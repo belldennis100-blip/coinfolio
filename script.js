@@ -20,7 +20,7 @@ $("#themeBtn").addEventListener("click", () => document.body.classList.toggle("d
 $("#balanceEye").addEventListener("click", () => {
   const value = $("#balanceValue");
   const hidden = value.dataset.hidden === "true";
-  value.textContent = hidden ? "$84,320.64" : "$••,•••.••";
+  value.textContent = hidden ? "$500,000.00" : "$••,•••.••";
   value.dataset.hidden = hidden ? "false" : "true";
 });
 
