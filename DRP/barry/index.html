@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coinfolio</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231baa67'/%3E%3Cpath d='M7 10 16 5l9 5v12l-9 5-9-5V10Z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Coinfolio home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="m8 9 4-2 4 2v6l-4 2-4-2V9Z"/></svg>
+        </span>
+        <span>Coinfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Overview</span>
+        </button>
+        <button class="nav-item" data-view="markets">
+          <svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 7-8"/><path d="M14 7h5v5"/></svg>
+          <span>Markets</span>
+        </button>
+        <button class="nav-item" data-view="portfolio">
+          <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M8 6V4h8v2M3 11h18"/><circle cx="16" cy="15" r="1"/></svg>
+          <span>Portfolio</span>
+        </button>
+        <button class="nav-item" data-view="transactions">
+          <svg viewBox="0 0 24 24"><path d="M7 7h13l-3-3M17 17H4l3 3M20 7l-3 3M4 17l3-3"/></svg>
+          <span>Transactions</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" id="settingsBtn">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2H9.8V20a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L5 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3.8 14h-.2V9h.2a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L5 6l1.8-1.8.1.1a1.7 1.7 0 0 0 1.9.3A1.7 1.7 0 0 0 9.8 3v-.2H15V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 6l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v5H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+          <span>Settings</span>
+        </button>
+        <button class="profile">
+          <span class="avatar">JD</span>
+          <span class="profile-copy"><strong>Barry</strong><small>jordan@coinfolio.io</small></span>
+          <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand">
+          <span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="m8 9 4-2 4 2v6l-4 2-4-2V9Z"/></svg></span>
+        </div>
+        <div class="search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+          <input type="search" id="searchInput" placeholder="Search assets" aria-label="Search assets" />
+          <kbd>⌘ K</kbd>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" aria-label="Notifications">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg>
+            <span class="notification-dot"></span>
+          </button>
+          <button class="icon-btn" aria-label="Theme" id="themeBtn">
+            <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c-1 1-3 1-5-1-3-3-5-6-4-8Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow">PORTFOLIO OVERVIEW</p>
+            <h1>Good morning, Barry</h1>
+          </div>
+          <button class="primary-btn" id="addAssetBtn">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            Add asset
+          </button>
+        </section>
+
+        <section class="stats-grid">
+          <article class="stat-card balance-card">
+            <div class="stat-head">
+              <span>Total balance</span>
+              <button class="eye-btn" id="balanceEye" aria-label="Hide balance">
+                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </button>
+            </div>
+            <div class="balance" id="balanceValue">$500,000.00</div>
+            <div class="gain"><span>+$2,461.20</span><span class="gain-pill">+3.01%</span><small>today</small></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-head"><span>All-time profit</span><span class="muted-icon">↗</span></div>
+            <div class="stat-value">+$18,642.30</div>
+            <div class="gain"><span class="positive">+28.42%</span><small>from investment</small></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-head"><span>24h change</span><span class="muted-icon">◷</span></div>
+            <div class="stat-value">+$2,461.20</div>
+            <div class="gain"><span class="positive">+3.01%</span><small>in the last day</small></div>
+          </article>
+        </section>
+
+        <section class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Portfolio value</h2>
+              <div class="chart-value">$500,000.00 <span>+3.01%</span></div>
+            </div>
+            <div class="range-picker" role="group" aria-label="Chart range">
+              <button data-range="1D">1D</button>
+              <button data-range="1W">1W</button>
+              <button data-range="1M" class="active">1M</button>
+              <button data-range="3M">3M</button>
+              <button data-range="1Y">1Y</button>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <div class="y-labels"><span>$530k</span><span>$480k</span><span>$430k</span><span>$380k</span></div>
+            <svg class="chart" viewBox="0 0 900 220" preserveAspectRatio="none" role="img" aria-label="Portfolio value chart">
+              <defs>
+                <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#22c55e" stop-opacity=".18"/>
+                  <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g class="grid"><line x1="0" y1="20" x2="900" y2="20"/><line x1="0" y1="78" x2="900" y2="78"/><line x1="0" y1="136" x2="900" y2="136"/><line x1="0" y1="194" x2="900" y2="194"/></g>
+              <path class="area" d="M0 170 C40 174 55 158 90 162 C125 166 140 145 175 150 C210 155 225 128 260 134 C295 140 315 118 350 122 C385 126 400 112 435 116 C470 120 490 96 525 102 C560 108 580 82 615 88 C650 94 670 70 705 76 C740 82 760 54 795 62 C830 70 860 42 900 48 L900 220 L0 220 Z"/>
+              <path class="line" d="M0 170 C40 174 55 158 90 162 C125 166 140 145 175 150 C210 155 225 128 260 134 C295 140 315 118 350 122 C385 126 400 112 435 116 C470 120 490 96 525 102 C560 108 580 82 615 88 C650 94 670 70 705 76 C740 82 760 54 795 62 C830 70 860 42 900 48"/>
+              <circle class="chart-dot" cx="900" cy="48" r="5"/>
+            </svg>
+            <div class="x-labels"><span>Sep 1</span><span>Sep 8</span><span>Sep 15</span><span>Sep 22</span><span>Sep 30</span></div>
+          </div>
+        </section>
+
+        <section class="allocation-card">
+          <div class="section-head">
+            <h2>Asset allocation</h2>
+            <button class="text-btn">View portfolio <span>›</span></button>
+          </div>
+          <div class="allocation-body">
+            <div class="donut" role="img" aria-label="Asset allocation chart">
+              <div class="donut-center"><strong>$500.0k</strong><span>Total</span></div>
+            </div>
+            <div class="legend">
+              <div class="legend-row"><span><i class="dot bitcoin"></i>Bitcoin</span><strong>42.5%</strong><small>$212,500</small></div>
+              <div class="legend-row"><span><i class="dot ethereum"></i>Ethereum</span><strong>28.3%</strong><small>$141,500</small></div>
+              <div class="legend-row"><span><i class="dot solana"></i>Solana</span><strong>16.2%</strong><small>$81,000</small></div>
+              <div class="legend-row"><span><i class="dot other"></i>Others</span><strong>13.0%</strong><small>$65,000</small></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="assets-card">
+          <div class="section-head">
+            <h2>Your assets</h2>
+            <button class="text-btn">View all <span>›</span></button>
+          </div>
+          <div class="asset-table">
+            <div class="table-head"><span>Asset</span><span>Price</span><span>24h</span><span>Holdings</span></div>
+            <div class="asset-row" data-name="Bitcoin BTC">
+              <div class="asset-name"><span class="coin btc">₿</span><div><strong>Bitcoin</strong><small>BTC</small></div></div>
+              <strong>$67,842.30</strong>
+              <span class="change up">+2.84%</span>
+              <div class="holding"><strong>$212,500.00</strong><small>3.132264 BTC</small></div>
+            </div>
+            <div class="asset-row" data-name="Ethereum ETH">
+              <div class="asset-name"><span class="coin eth">◆</span><div><strong>Ethereum</strong><small>ETH</small></div></div>
+              <strong>$3,521.84</strong>
+              <span class="change up">+1.42%</span>
+              <div class="holding"><strong>$141,500.00</strong><small>40.177862 ETH</small></div>
+            </div>
+            <div class="asset-row" data-name="Solana SOL">
+              <div class="asset-name"><span class="coin sol"><i></i></span><div><strong>Solana</strong><small>SOL</small></div></div>
+              <strong>$148.29</strong>
+              <span class="change down">−0.76%</span>
+              <div class="holding"><strong>$81,000.00</strong><small>546.226988 SOL</small></div>
+            </div>
+            <div class="asset-row" data-name="USD Coin USDC">
+              <div class="asset-name"><span class="coin usdc">$</span><div><strong>USD Coin</strong><small>USDC</small></div></div>
+              <strong>$1.00</strong>
+              <span class="change up">+0.01%</span>
+              <div class="holding"><strong>$65,000.00</strong><small>65,000 USDC</small></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="modal-backdrop" id="modal" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+        <h2 id="modalTitle">Add asset</h2>
+        <label>Asset<select id="assetSelect"><option>Bitcoin (BTC)</option><option>Ethereum (ETH)</option><option>Solana (SOL)</option><option>USD Coin (USDC)</option></select></label>
+        <label>Amount<input id="assetAmount" type="number" min="0" step="0.0001" placeholder="0.00" /></label>
+        <button class="primary-btn modal-submit" id="modalSubmit">Add to portfolio</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
